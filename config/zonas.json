@@ -1,0 +1,79 @@
+{
+  "costa_atlantica": {
+    "descripcion": "Costa Atlántica argentina (Partido de la Costa hasta Mar del Plata)",
+    "lugares": [
+      "San Clemente del Tuyú, Buenos Aires, Argentina",
+      "Santa Teresita, Buenos Aires, Argentina",
+      "San Bernardo, Buenos Aires, Argentina",
+      "Mar de Ajó, Buenos Aires, Argentina",
+      "Pinamar, Buenos Aires, Argentina",
+      "Cariló, Buenos Aires, Argentina",
+      "Valeria del Mar, Buenos Aires, Argentina",
+      "Villa Gesell, Buenos Aires, Argentina",
+      "Mar de las Pampas, Buenos Aires, Argentina",
+      "Mar Azul, Buenos Aires, Argentina",
+      "Mar Chiquita, Buenos Aires, Argentina",
+      "Mar del Plata, Buenos Aires, Argentina"
+    ]
+  },
+  "costa_atlantica_sur": {
+    "descripcion": "Costa bonaerense al sur de Mar del Plata",
+    "lugares": [
+      "Chapadmalal, Buenos Aires, Argentina",
+      "Miramar, Buenos Aires, Argentina",
+      "Necochea, Buenos Aires, Argentina",
+      "Claromecó, Buenos Aires, Argentina",
+      "Monte Hermoso, Buenos Aires, Argentina"
+    ]
+  },
+  "pinamar_y_alrededores": {
+    "descripcion": "Pinamar, Cariló, Valeria, Ostende y Villa Gesell",
+    "lugares": [
+      "Pinamar, Buenos Aires, Argentina",
+      "Cariló, Buenos Aires, Argentina",
+      "Ostende, Buenos Aires, Argentina",
+      "Valeria del Mar, Buenos Aires, Argentina",
+      "Villa Gesell, Buenos Aires, Argentina"
+    ]
+  },
+  "costa_uruguay": {
+    "descripcion": "Costa de Uruguay",
+    "lugares": [
+      "Piriápolis, Maldonado, Uruguay",
+      "Punta del Este, Maldonado, Uruguay",
+      "José Ignacio, Maldonado, Uruguay",
+      "La Pedrera, Rocha, Uruguay",
+      "La Paloma, Rocha, Uruguay",
+      "Punta del Diablo, Rocha, Uruguay"
+    ]
+  },
+  "brasil_sur": {
+    "descripcion": "Playas del sur de Brasil",
+    "lugares": [
+      "Florianópolis, Santa Catarina, Brasil",
+      "Bombinhas, Santa Catarina, Brasil",
+      "Balneário Camboriú, Santa Catarina, Brasil",
+      "Garopaba, Santa Catarina, Brasil",
+      "Praia do Rosa, Imbituba, Brasil"
+    ]
+  },
+  "patagonia_lagos": {
+    "descripcion": "Lagos de la Patagonia",
+    "lugares": [
+      "San Carlos de Bariloche, Río Negro, Argentina",
+      "Villa La Angostura, Neuquén, Argentina",
+      "San Martín de los Andes, Neuquén, Argentina",
+      "El Bolsón, Río Negro, Argentina"
+    ]
+  },
+  "sierras_cordoba": {
+    "descripcion": "Sierras de Córdoba",
+    "lugares": [
+      "Villa Carlos Paz, Córdoba, Argentina",
+      "La Cumbrecita, Córdoba, Argentina",
+      "Villa General Belgrano, Córdoba, Argentina",
+      "Mina Clavero, Córdoba, Argentina",
+      "Capilla del Monte, Córdoba, Argentina"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "nombre": "Costa en enero, cerca del mar",
+  "zona": "pinamar_y_alrededores",
+  "lugares": ["Mar de las Pampas, Buenos Aires, Argentina"],
+  "checkin": "2027-01-15",
+  "checkout": "2027-01-22",
+  "adultos": 4,
+  "ninos": 0,
+  "mascotas": 0,
+  "precio_max": 180,
+  "moneda": "USD",
+  "tipo_alojamiento": "entero",
+  "dormitorios_min": 2,
+  "servicios": ["wifi", "parrilla"],
+  "cerca_playa_m": 800,
+  "incluir_sin_resenas": true,
+  "rating_min": 4.6,
+  "paginas_max": 15,
+  "exhaustivo": false,
+  "detalles": true,
+  "detalles_max": 40
+}
